@@ -1,0 +1,7 @@
+node_modules/
+annotations.db
+annotations.db-journal
+.env
+.DS_Store
+npm-debug.log*
+tools/
